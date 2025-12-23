@@ -1,0 +1,826 @@
+<!-- protype properties to be checked -->
+
+get started your exciting journey with us section
+
+<!-- body {
+    background color-  #FEFCFB
+    w 1920
+    h 999
+}
+
+navbar{
+    width:1170px 
+    height:114px
+    background color:body color
+}
+
+logo{
+    height:24px 
+    width:130px
+    spacing with icon:10px
+}
+nav lists{
+    width:386px 
+    height:24px
+    gap:32px
+    text color: #222222
+}
+login{
+    width 44px
+    height 24px
+    color #FD8D3A
+
+}
+signup{
+    width 160px
+    height 50px
+    border radius 50px
+    bg color #FA7436
+    color #FFFFFF
+}
+content{
+    w 521
+    h 486
+    b-rad 5
+
+}
+content heading{
+    w 521
+    h 210
+    font Volkhov
+    font wgt bold
+    font size 64
+    line height 70
+    letter spacing 0%
+    color #222222
+    span color #FA7436
+}
+
+content paragraph{
+    width 497
+    height 120
+    poppins
+    font wgt regular
+    font size 20
+    line hgt 40
+    letter spacing 0%
+    color #666666
+}
+content button{
+    w 178
+    h 60
+    rad 5
+    bg #FFFFFF
+    color,bor colr #FA7436
+}
+
+tourist immage collection{
+    w 785
+    h 585
+
+}
+tourist image man{
+    w 500
+    h 530
+    colo FA7436
+}
+tourist image award button{
+    w 150
+    h 66
+    col 444444
+    bg FFFFFF
+}
+tourist image location button{
+    w 173
+    h 74
+    rad 10
+    heading color 444444
+    para color 666666
+    bg FFFFFF
+}
+tourist image rating button{
+    w 192 
+    h 68
+    rad 10
+    heading color 444444
+    para color 666666
+    bg color FFFFFF
+}
+tourist image plane flying{
+    w 785
+    h 191
+    color CCCCCC
+    bg color FFFFFF
+}
+
+tourist detail container{
+    w 841
+    h 124
+
+    
+}
+tourist detail container small{
+    w 793
+    h 60
+
+}
+tourist detail location {
+    w 126
+    h 52
+    line spacing 10
+    arrow color #FA7436
+    heading color #222222
+    para color #666666
+}
+tourist detail date{
+    w 101
+    h 52
+    line spacing 10
+    arrow color #FA7436
+    heading color #222222
+    para color #666666
+}
+tourist detail guest{
+    w 101
+    h 52
+    line spacing 10
+    arrow color #FA7436
+    heading color #222222
+    para color #666666
+}
+tourist detail explore now button{
+    w 165
+    h 60
+    rad 5
+    bg color #FA7436
+    color #FFFFFF
+}
+
+
+
+ -->
+
+
+ <!-- things you need to do section 
+
+ body{
+    w 1920
+    h 724
+ bg color #F7F8FC
+ }
+
+ sub body{
+    w 1170
+    h 484
+   
+ }
+ content {
+    w 521
+    h 142
+    line spacing 24
+
+ }
+ content heading{
+    w 521 
+    h 54
+    font Volkhov
+    font wght bold
+    font size 48
+    line height 54
+    letter spacing 0%
+    color #222222
+    span color #FA7436
+ }
+ content para{
+    w 482
+    h 64
+    font family poppins
+    font size 18
+    line height 32
+    letter spacing 0%
+    color #666666
+ }
+ floating plane icon{
+    w 179.9
+    h 130.73
+    color 999999
+ }
+ card cotainer{
+    w 1170
+    h 484-142-margin-top(of whole of sub body)
+ }
+ card{
+    w 370
+    h 278
+    heading color #222222
+    para color #666666
+    curve color #FFF8F5
+    bg color #FFFFFF
+ }
+
+
+
+ -->
+
+
+ <!-- exclusive deals & discounts section 
+
+ body{
+    w 1920
+    h 960
+    bg color #FEFCFB
+ }
+
+ sub body{
+    w 1170
+    h 720
+ }
+
+ content{
+    w 675
+    h 142
+    line spacing 24
+
+ }
+ content heading{
+    w 675
+    h 54
+    font Volkhov
+    font weight bold
+    font size 48
+    line height 54
+    letter spacing 0%
+    color #222222
+    span color #FA7436
+ }
+ content para{
+    w 433
+    h 64
+    font family poppins
+    font weight regular
+    font size 18
+    line height 32
+    letter spacing 0%
+    color #666666
+ }
+ card container{
+    w 1170
+    h 426
+
+ }
+ cards{
+    w 270
+    h 426
+    bg color FEFCFB
+ }
+ cards image{
+    w 270
+    h 290
+    rad 8
+
+ }
+ cards heading{
+    w 238
+    h 26
+    horizontal spacing 131
+    rad 8
+ }
+ cards title{
+    color #222222
+    poppins
+    font wgt medium
+    font size 24
+    line height 26
+    letter spacing 0%
+ }
+ cards star and rating{
+   
+    w 48
+    h 20
+    rating{
+        w 24
+        h 20
+         color #666666
+    }
+    star{
+        w 16
+        h 16
+        rad 10
+    }
+
+ }
+
+ card para{
+    w 238
+    h 28
+    h-space 61
+
+ }
+ card location{
+    w 66.57
+    h 20
+    h space 8
+    loc name{
+        w 46
+        h 20
+        poppins
+        wt regular
+        fon size 16
+        line hgt 20
+        ltr spac 0
+        col #666666
+    }
+    loc icon{
+        color #999999
+    }
+ }
+ price collec{
+    w 110
+    h 28
+    h spac 16
+    rad 8
+    price strike{
+        w 42
+        h 24
+        col #666666
+    }
+    price bubble{
+        w 42
+        h 24
+        poppins
+        wt semibold
+        size 16
+        li hgt 24
+        ltr spc 0
+        color #FA7436
+        bg color #FFE7DB
+    }
+ }
+
+ arrow buttons{
+    w 104
+    h 40
+    h spc 24
+    light arrow{
+        w 40
+        h 40
+        bg #FEFCFB
+        col #999999
+    }
+    dark arrow{
+        w 40
+        h 40
+        bg #FA7436
+        col FFFFFF
+    }
+ } -->
+
+ <!-- best vacation plan section 
+
+ body{
+    w 1920
+    h 893
+    col #FEFCFB
+ }
+
+ sub body{
+    w 1170
+    h 653
+
+ }
+
+ content{
+    w 521
+    h 142
+    lin hgt 24
+ }
+
+ content heading{
+    w 432
+    h 54
+    font family Volkhov
+    font wgt bold
+    font size 48
+    line height 54
+    ltr spc 0
+    color #222222
+    span color #FA7436
+ }
+ content para{
+    w 521
+    h 64
+    poppins
+    font wgt regular
+    fnt siz 18
+    lin hgt 32
+    ltr spc 0
+    color #666666
+ }
+ floating tree{
+    w 105.51
+    h 81
+    h spac -7
+    color #999999
+ }
+ arrows{
+    w 112
+    h 40
+    h spac 32
+    light arrow{
+        w 40
+        h 40
+        bg #FEFCFB
+        color #999999
+    }
+    dark arrow{
+        w 40
+        h 40
+        bg color #FA7436
+
+    }
+ }
+ cards container{
+    w 1170
+    h 653-81-40-mt
+ }
+ cards{
+    w 370
+    h 447
+    rad 16
+ }
+ cards image{
+    w 369
+    h 327
+    rad 16
+    bg white
+ }
+ cards heading{
+    w 319
+    h 32
+    h spac 74
+ }
+ cards heading title{
+    w 164
+    h 32
+    poppins 
+    medium wght
+    24 size
+    32 line hgt
+    0 ltr spc
+    color #222222
+ }
+ cards heading price{
+    w 81
+    h 32
+    poppins 
+    semi bold
+    24 size
+    32 hgt
+    0 spc
+    color #FA7436
+ }
+ cards para{
+    w 317.31
+    h 24
+    h spc 124
+ }
+ cards para left part{
+    w 144.88
+    h 24
+    h 14
+ }
+ cards para loc icon{
+    col #FA7436
+ }
+ cards para days{
+    w 111.59
+    h 24
+    poppins
+    medium
+    16 size
+    24 hgt
+    0 spc
+    col 666666
+ }
+ cards para right part{
+    w 48
+    h 24
+    h spc 8
+    rad 10
+    star{
+        w 16
+        h 16
+        rad 10
+    }
+    rating{
+        w 24
+        h 24
+        poppins
+        regular
+        16 size
+        hgt 24
+        0 spc
+        col #666666
+    }
+ } -->
+
+ <!-- what people say about us section 
+
+ body{
+    w 1920
+    h 596
+    bg F7F8FC
+ }
+
+ sub body{
+    w 1103
+    h 356
+ }
+ content{
+    w 394
+    h 268
+
+ }
+ content heading{
+    w 388
+    h 108
+    Volkhov
+    bold
+    48 size
+    54 hgt
+    0 spc
+    col #222222
+    span col #FA7436
+ }
+ content para{
+    w 394
+    h 64
+    roboto
+    regular 
+    16
+    32 hgt
+    0 spc
+    col #666666
+ }
+ content arrows{
+    w 112
+    h 40
+    h spc 32
+    light arrow{
+        w 40
+        h 40
+        bg #FEFCFB
+        col #999999
+    }
+    dark arrow{
+        w 40
+        h 40
+        col #FFFFFF
+        bg #FA7436
+    }
+ }
+
+ card plus person{
+    w 541
+    h 279
+    card{
+        w 504 
+        h 245
+        rad 10
+    }
+    person{
+        w 68
+        h 68
+    }
+ }
+ card para{
+    w 402
+    h 96
+    poppins
+    medium
+    16 si
+    32 hg
+    0 sp
+    col #444444
+ }
+ card nae{
+    w 101
+    h 27
+    poppins 
+    semibold
+    18 si
+    auto hg
+    0 sp
+    col #222222
+
+ }
+ card loc{
+    w 116
+    h 21
+    poppins
+    medium
+    14
+    auto
+    0
+    col #666666
+ }
+ floating plane{
+    w 168.56
+    h 188.06
+    col #999999
+ }
+  -->
+
+  <!-- get update with latest blog
+
+  body{
+    w 1920
+    h 805
+    bg #FEFCFB
+  }
+
+  heading{
+    w 646
+    h 54
+    Volkhov
+    bold 
+    48
+    54
+    0
+    col #000000
+    span col #FA7436
+  }
+
+  cards{
+    w 270
+    h 388
+    v sp 24
+    rad 8
+    head color #222222
+    para color #999999
+    image{
+        w 270
+        h 270
+        rad 8
+    }
+    content{
+        w 244
+        h 94
+        v sp 16
+        heading {
+            w 244
+            h 52
+            poppins 
+            medium
+            18
+            26
+            0
+            col #222222
+        }
+        para{
+           w 98
+           h 26
+           inter
+           regular
+           16
+           26
+           0
+           col #999999 
+        }
+
+    }
+  }
+  dots{
+    w 54
+    h 14
+    h spc 10
+    lgt col #E5E5E5
+    dak col #FA7436
+    dot w,h 14
+  }
+
+   -->
+
+   footer section 
+
+   body{
+    w 1920
+    h 898
+    col #F7F8FC half
+   }
+
+   subscribe container{
+    w 1170.25
+    h 416
+    col #FA7436
+
+   }
+   sub container{
+    w 708
+    h 256
+    v spa 64
+   }
+   subscribe heading{
+    w 708
+    h 124
+    Volkhov
+    bold
+    48
+    auto
+    0
+    col #FFFFFF
+   }
+   form{
+    w 674
+    h 68
+    bg white
+   }
+   email{
+    w 146.67
+    h 24
+    col #999999
+    poppins 
+    regular 
+    16
+    auto
+    0
+   }
+   email icon{
+      bg #C4C4C4
+      w 18.67
+      h 16
+      col #999999
+   }
+   subscribe button{
+      w 132
+      h 50
+      rad 8
+      col #FFFFFF
+      bg #FA7436
+   }
+   subscribe button content{
+      w 80
+      h 24
+      poppins
+      regular
+      16 
+      auto
+      0
+
+   }
+
+   article content{
+      w 254
+      h 176
+
+   }
+   article heading{
+      w 130
+      h 24
+      h spc 10
+      head col #222222
+      icon col #666666
+   }
+   article para{
+      w 254
+      h 64
+      poppins
+      16 
+      32
+      0
+      col #666666
+   }
+   social links{
+      w 176
+      h 48
+      dark bg #FA7436
+      light col #444444
+      light bg #FFFFFF
+   }
+
+   article list container{
+      w 598
+      h 210
+      h spa 130
+      head col #222222
+      para col #666666
+      max-w 140
+      m-h 210
+
+   }
+   hr{
+      w 1170
+
+   }
+   copyright contain{
+      w 1172
+      h 24
+      col #666666
+      left w 347,h 24
+      right w 156,h 24
+      poppins 
+      regular
+      16
+      auto
+      0
+   }
